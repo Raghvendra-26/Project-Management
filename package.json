@@ -1,0 +1,22 @@
+{
+  "name": "projectmanagement",
+  "version": "1.0.0",
+  "description": "project management app",
+  "keywords": [
+    "API",
+    "creation",
+    "backend"
+  ],
+  "license": "ISC",
+  "author": "Raghvendra Singh",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "devDependencies": {
+    "prettier": "3.6.2"
+  }
+}
